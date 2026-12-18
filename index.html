@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Finds Lab — Featured Amazon Finds</title>
+<meta name="description" content="Hand-picked Amazon finds featured on Daily Finds Lab shorts. Compare specs and check the current price on Amazon.">
+<meta name="theme-color" content="#0b0d12">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Daily Finds Lab — Featured Amazon Finds">
+<meta property="og:description" content="Hand-picked Amazon finds featured on Daily Finds Lab shorts. Check the current price on Amazon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://illuwa.github.io/daily-finds/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Cpath d='M18 20h28v6H18zm0 11h20v6H18zm0 11h14v6H18z' fill='%23ffb020'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0b0d12;
+    --bg-soft: #12151d;
+    --card: #161a24;
+    --card-border: #262c3a;
+    --text: #f2f4f8;
+    --muted: #9aa3b2;
+    --accent: #ffb020;
+    --accent-ink: #1a1200;
+    --link: #7cc4ff;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 600px at 50% -10%, #1b2233 0%, var(--bg) 60%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  a { color: var(--link); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+  /* Affiliate disclosure bar — always first */
+  .disclosure {
+    background: #23283a;
+    border-bottom: 1px solid #343b52;
+    color: #dfe5f1;
+    font-size: 13px;
+    padding: 10px 16px;
+    text-align: center;
+  }
+  .disclosure strong { color: #fff; }
+
+  header.hero { padding: 28px 0 8px; text-align: center; }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin-bottom: 8px;
+  }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--accent);
+    color: var(--accent-ink); display: inline-grid; place-items: center;
+    font-weight: 900; letter-spacing: 0; font-size: 15px;
+  }
+  h1 { font-size: clamp(26px, 6vw, 38px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 auto 6px; max-width: 560px; font-size: 15px; }
+  .hero-note { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
+
+  main { padding: 18px 0 8px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 720px) {
+    .grid { grid-template-columns: 1fr 1fr; gap: 18px; }
+  }
+
+  .card {
+    background: linear-gradient(180deg, #1a1f2c 0%, var(--card) 100%);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: 18px 18px 16px;
+    display: flex; flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0,0,0,.28);
+  }
+  .tag {
+    align-self: flex-start;
+    font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--accent); background: rgba(255,176,32,.12);
+    border: 1px solid rgba(255,176,32,.35);
+    padding: 3px 9px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .card h2 { font-size: 19px; line-height: 1.3; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .features { margin: 0 0 16px; padding: 0; list-style: none; }
+  .features li {
+    position: relative; padding-left: 22px; margin: 0 0 7px; font-size: 14.5px; color: #d7dce6;
+  }
+  .features li::before {
+    content: ""; position: absolute; left: 4px; top: .58em;
+    width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+  }
+  .card-actions { margin-top: auto; }
+  .btn-primary {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: var(--accent); color: var(--accent-ink);
+    font-weight: 800; font-size: 16px; padding: 14px 16px; border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(255,176,32,.25);
+  }
+  .btn-primary:active { transform: translateY(1px); }
+  .affiliate-caption {
+    display: block; text-align: center; color: var(--muted);
+    font-size: 11.5px; margin: 7px 0 0;
+  }
+  .btn-secondary {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    margin-top: 10px; padding: 11px 14px; border-radius: 12px;
+    border: 1px solid #34405a; color: #cfe2ff; font-size: 14px; font-weight: 600;
+    background: rgba(124,196,255,.06);
+  }
+
+  footer {
+    color: var(--muted); font-size: 12.5px; text-align: center;
+    padding: 26px 16px 40px; line-height: 1.6;
+  }
+  footer .foot-disclosure {
+    border: 1px solid var(--card-border); background: rgba(255,255,255,.03);
+    border-radius: 12px; padding: 12px 14px; margin: 0 auto 12px; max-width: 640px;
+    color: #c7cedb;
+  }
+  footer a { color: #9fc9ff; }
+</style>
+</head>
+<body>
+
+<div class="disclosure" role="note">
+  <strong>Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases.
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">D</span> Daily Finds Lab</div>
+    <h1>Featured Amazon Finds</h1>
+    <p class="sub">The products we feature in our shorts — with the key specs in one place.</p>
+    <p class="hero-note">Prices and availability change often. Check the current price on Amazon.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+
+    <!-- SOFIRN SD08 Dive Light · ASIN B0F6B94J7C -->
+    <article class="card" id="sofirn-sd08">
+      <span class="tag">Dive Gear</span>
+      <h2>SOFIRN SD08 Dive Light</h2>
+      <ul class="features">
+        <li>Twist right for 3 brightness levels, up to 3,200 lumens</li>
+        <li>Twist left for a hidden RGB signal ring (red, green, blue)</li>
+        <li>USB-C rechargeable 21700 battery in a 124.1 mm pocket-sized body</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn-primary" href="https://amzn.to/4u1xm46" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
+        <a class="btn-secondary" href="https://youtube.com/shorts/uGCkLglTyp8" target="_blank" rel="noopener">▶ Watch Short</a>
+      </div>
+    </article>
+
+    <!-- HexClad 12" Hybrid Nonstick Frying Pan with Lid · ASIN B09ZV37WC6 -->
+    <article class="card" id="hexclad-12-pan">
+      <span class="tag">Kitchen</span>
+      <h2>HexClad 12" Hybrid Nonstick Frying Pan with Lid</h2>
+      <ul class="features">
+        <li>Laser-etched hexagonal stainless steel hybrid surface with ceramic nonstick coating (PFAS-free)</li>
+        <li>Tri-ply aluminum core for even heating — induction compatible, metal-utensil and dishwasher safe</li>
+        <li>Pan oven safe up to 900°F; vented tempered-glass lid included (oven safe to 400°F)</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn-primary" href="https://www.amazon.com/dp/B09ZV37WC6?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
+        <a class="btn-secondary" href="https://youtube.com/shorts/MKbD7Z33aTM" target="_blank" rel="noopener">▶ Watch Short</a>
+      </div>
+    </article>
+
+    <!-- NOCO Boost Plus GB40 1,000A Jump Starter · ASIN B015TKUPIC -->
+    <article class="card" id="noco-gb40">
+      <span class="tag">Car &amp; Road</span>
+      <h2>NOCO Boost Plus GB40 1,000A Jump Starter</h2>
+      <ul class="features">
+        <li>1,000 amps of lithium starting power for gas engines up to 6.0L and diesel up to 3.0L</li>
+        <li>Up to 20 jump starts on one charge — spark-proof with reverse-polarity protection</li>
+        <li>Doubles as a USB power bank with a 100-lumen LED light and 7 modes</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn-primary" href="https://www.amazon.com/dp/B015TKUPIC?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
+        <a class="btn-secondary" href="https://youtube.com/shorts/LKLPn6C_FWo" target="_blank" rel="noopener">▶ Watch Short</a>
+      </div>
+    </article>
+
+    <!-- AMOREPACIFIC Color Control Cushion Compact SPF 50+ · ASIN B00BETY3O0 -->
+    <article class="card" id="amorepacific-cushion">
+      <span class="tag">K-Beauty</span>
+      <h2>AMOREPACIFIC Color Control Cushion Compact SPF 50+</h2>
+      <ul class="features">
+        <li>Broad-spectrum SPF 50+ in a buildable, breathable cushion foundation with a dewy finish</li>
+        <li>Patented foam cells keep the formula from spilling — travel-friendly, refill included</li>
+        <li>For all skin types with up to 8 hours of wear, in 5 shades with pink or yellow undertones</li>
+      </ul>
+      <div class="card-actions">
+        <a class="btn-primary" href="https://www.amazon.com/dp/B00BETY3O0?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
+        <a class="btn-secondary" href="https://youtube.com/shorts/hic7aeyvZ6A" target="_blank" rel="noopener">▶ Watch Short</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-disclosure">
+      <strong>Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases.
+      Products listed here are linked to Amazon.com with our affiliate tag. Prices, availability and ratings are shown on Amazon and can change at any time.
+    </p>
+    <p>Daily Finds Lab · <a href="https://www.youtube.com/@illuwafinds" target="_blank" rel="noopener">YouTube @illuwafinds</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
