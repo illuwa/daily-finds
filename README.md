@@ -5,6 +5,7 @@ YouTube 채널 **Daily Finds Lab** (`@illuwafinds`) 쇼츠에서 소개한 아�
 - 공개 URL: https://illuwa.github.io/daily-finds/
 - 호스팅: GitHub Pages (branch `main`, root `/`, 정적 HTML)
 - Amazon Associates 태그: `illuwa-20`
+- 무료 리소스 배너: `#free-liveaboard-checklist` — Gumroad 무료 리브어보드 체크리스트(`https://illuwa.gumroad.com/l/liveaboard-checklist`, 이미지 `liveaboard-checklist.png`)
 
 ## 새 쇼츠를 올린 뒤 페이지에 상품 추가하기
 

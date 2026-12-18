@@ -113,6 +113,30 @@
     background: rgba(124,196,255,.06);
   }
 
+  /* Free liveaboard checklist banner */
+  .free-section { margin-top: 28px; }
+  .free-banner {
+    display: grid; grid-template-columns: 1fr; gap: 18px; align-items: center;
+    background: linear-gradient(135deg, #0e2a3a 0%, #12202e 55%, #1a1f2c 100%);
+    border: 1px solid #1f5a6e; border-radius: var(--radius);
+    padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.28);
+  }
+  @media (min-width: 720px) {
+    .free-banner { grid-template-columns: 220px 1fr; gap: 22px; padding: 20px; }
+  }
+  .free-banner .thumb { display: block; line-height: 0; }
+  .free-banner img {
+    display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto;
+    border-radius: 12px; border: 1px solid #24455a;
+  }
+  .free-banner .tag {
+    color: #7ce0ff; background: rgba(124,224,255,.1); border-color: rgba(124,224,255,.35);
+  }
+  .free-banner h2 { font-size: 21px; line-height: 1.3; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .free-banner p { margin: 0 0 14px; color: #d7dce6; font-size: 14.5px; }
+  .free-banner .btn-primary { display: inline-block; width: auto; padding: 12px 22px; }
+  .free-banner .free-caption { color: var(--muted); font-size: 12px; margin: 8px 0 0; }
+
   footer {
     color: var(--muted); font-size: 12.5px; text-align: center;
     padding: 26px 16px 40px; line-height: 1.6;
@@ -224,6 +248,22 @@
     </article>
 
   </div>
+
+  <!-- Free resource: Liveaboard Diver's Packing & Prep Checklist (Gumroad) -->
+  <section class="free-section" id="free-liveaboard-checklist" aria-labelledby="checklist-title">
+    <div class="free-banner">
+      <a class="thumb" href="https://illuwa.gumroad.com/l/liveaboard-checklist" target="_blank" rel="noopener">
+        <img src="liveaboard-checklist.png" alt="Cover of The Liveaboard Diver's Packing &amp; Prep Checklist — 18-page printable PDF" width="600" height="600" loading="lazy">
+      </a>
+      <div>
+        <span class="tag">Free Download · Scuba &amp; Liveaboard</span>
+        <h2 id="checklist-title">The Liveaboard Diver's Packing &amp; Prep Checklist</h2>
+        <p>An 18-page printable PDF for divers heading out on a liveaboard — a 60-day countdown, save-a-dive kit, camera &amp; lithium-battery rules, cabin hacks and a blank 12-dive log.</p>
+        <a class="btn-primary" href="https://illuwa.gumroad.com/l/liveaboard-checklist" target="_blank" rel="noopener">Get the Free PDF — $0+</a>
+        <p class="free-caption">Pay what you want — $0 is fine · A4 · Instant download on Gumroad. The PDF includes a few Amazon gear picks (affiliate links).</p>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
