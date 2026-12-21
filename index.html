@@ -137,6 +137,23 @@
   .free-banner .btn-primary { display: inline-block; width: auto; padding: 12px 22px; }
   .free-banner .free-caption { color: var(--muted); font-size: 12px; margin: 8px 0 0; }
 
+  /* Today's Pick — latest featured product, above the fold */
+  .today-pick {
+    background: linear-gradient(180deg, #1f2a44 0%, var(--card) 100%);
+    border: 1px solid #3d4f78;
+    border-radius: var(--radius);
+    padding: 16px 18px 16px;
+    margin: 2px 0 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+  }
+  .today-pick .pick-disclosure {
+    margin: 0 0 8px; font-size: 11.5px; color: var(--muted);
+  }
+  .today-pick h2 { font-size: clamp(20px, 5.4vw, 26px); line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .today-pick .features { margin: 0 0 14px; }
+  .today-pick .features li { font-size: 14px; margin: 0 0 4px; }
+  .today-pick .btn-primary { padding: 15px 16px; font-size: 17px; }
+
   footer {
     color: var(--muted); font-size: 12.5px; text-align: center;
     padding: 26px 16px 40px; line-height: 1.6;
@@ -165,6 +182,19 @@
 </header>
 
 <main class="wrap">
+  <!-- Today's Pick — latest featured product (rotate this block on every routine run; no price/delivery-date figures) -->
+  <section id="today-pick" class="today-pick" aria-labelledby="today-pick-title">
+    <p class="pick-disclosure">#ad · As an Amazon Associate I earn from qualifying purchases.</p>
+    <h2 id="today-pick-title">Today's Pick: Bedsure Heated Blanket Throw</h2>
+    <ul class="features">
+      <li>6 heat levels and 6 timer settings with a default 8-hour auto shut-off</li>
+      <li>One-touch preheat warms up at level 6, then holds level 4</li>
+      <li>Flannel top + sherpa backing · 50" x 60" · machine washable · ETL &amp; FCC certified</li>
+    </ul>
+    <a class="btn-primary" href="https://www.amazon.com/dp/B0BZR6YBHK?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
+    <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
+  </section>
+
   <div class="grid">
 
     <!-- Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey, 50"x60" · ASIN B0BZR6YBHK -->
@@ -177,7 +207,7 @@
         <li>Soft flannel top with thick sherpa backing · 50" x 60" throw · machine washable · 100W · ETL &amp; FCC certified</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B0BZR6YBHK?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0BZR6YBHK?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/Lle0lsMnrH4" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -193,7 +223,7 @@
         <li>USB-C in &amp; out doubles as a power bank, plus a 3-mode flashlight (flashlight, SOS, strobe) — compact enough for a glovebox; not for tires over 25" (large trucks)</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B0CS3B7MD8?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0CS3B7MD8?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/_aDcR1nIGlM" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -209,7 +239,7 @@
         <li>Stainless steel inner container and lid are dishwasher-safe; soft-touch matte exterior in Faded Blue</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B09BDG5RP3?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B09BDG5RP3?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/QH6pgejGjJg" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -225,7 +255,7 @@
         <li>Triple-wall vacuum insulated stainless steel keeps drinks cold up to 24 hours (cold drinks only); 24 oz slim shape fits standard cup holders — dishwasher-safe lid, hand-wash bottle</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B0FJN3BTPV?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0FJN3BTPV?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/uBxOvpYTvdk" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -241,7 +271,7 @@
         <li>Waterproof (IPX8), 16GB of storage, and no apps or notifications to pull you away</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B0CFPJYX7P?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0CFPJYX7P?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/o7zgR4FyN3c" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -257,7 +287,7 @@
         <li>Removable drip tray fits travel mugs up to 7.2" tall; hot water on demand for instant soups and oatmeal</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B078NN17K3?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B078NN17K3?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/j5vy0dpaIz0" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -273,7 +303,7 @@
         <li>13 MP wide-angle auto-framing camera with built-in shutter and mic/camera-off button — wall mount and Fire TV remote included</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B0C5DPSW5Y?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0C5DPSW5Y?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/B1wXKXop27w" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -289,7 +319,7 @@
         <li>Includes a 16 oz pint with storage lid and Creamerizer paddle — pint, lid and paddle are top-rack dishwasher safe</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B09QV24FFZ?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B09QV24FFZ?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/WaLbAHbGWIw" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -305,7 +335,7 @@
         <li>Includes pouring shield, flat beater, dough hook and wire whisk — available in over 20 colors</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B00007G309?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B00007G309?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/_pf9k0KSA8g" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -321,7 +351,7 @@
         <li>USB-C rechargeable 21700 battery in a 124.1 mm pocket-sized body</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://amzn.to/4u1xm46" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B0F6B94J7C?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/uGCkLglTyp8" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -337,7 +367,7 @@
         <li>Pan oven safe up to 900°F; vented tempered-glass lid included (oven safe to 400°F)</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B09ZV37WC6?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B09ZV37WC6?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/MKbD7Z33aTM" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -353,7 +383,7 @@
         <li>Doubles as a USB power bank with a 100-lumen LED light and 7 modes</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B015TKUPIC?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B015TKUPIC?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/QJlgbHEd2bc" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -369,7 +399,7 @@
         <li>For all skin types with up to 8 hours of wear, in 5 shades with pink or yellow undertones</li>
       </ul>
       <div class="card-actions">
-        <a class="btn-primary" href="https://www.amazon.com/dp/B00BETY3O0?tag=illuwa-20" target="_blank" rel="noopener sponsored">Check Current Price on Amazon</a>
+        <a class="btn-primary" href="https://www.amazon.com/dp/B00BETY3O0?tag=illuwa-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a>
         <small class="affiliate-caption">Paid Amazon Affiliate Link</small>
         <a class="btn-secondary" href="https://youtube.com/shorts/TqKSA1_IFLs" target="_blank" rel="noopener">▶ Watch Short</a>
       </div>
@@ -404,5 +434,24 @@
   </div>
 </footer>
 
+
+<script>
+/* Channel tracking: switch the Amazon affiliate tag based on ?utm_source= (transparent direct amazon.com links, no redirect) */
+(function () {
+  var source = (new URLSearchParams(window.location.search).get('utm_source') || '').toLowerCase();
+  var tag = 'illuwa-20';
+  if (source === 'youtube') tag = 'illuwa-yt-20';
+  else if (source === 'pinterest') tag = 'illuwa-pin-20';
+  if (tag === 'illuwa-20') return;
+  document.querySelectorAll('a[href*="amazon.com/"]').forEach(function (a) {
+    try {
+      var u = new URL(a.getAttribute('href'), window.location.href);
+      if (u.hostname.replace(/^www\./, '') !== 'amazon.com') return;
+      u.searchParams.set('tag', tag);
+      a.setAttribute('href', u.toString());
+    } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>
